@@ -18,6 +18,7 @@ The goal is to record or import a sound, reshape its waveform directly with the 
 
 ## Later
 
+- Gain control
 - Repeat, reverse, move, and time-stretch sections
 - Edit frequency content, loudness, and individual samples
 - Play edits back in time with the project
